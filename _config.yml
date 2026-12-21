@@ -213,6 +213,10 @@ exclude:
   - docs/
   - vorsorgedepot/test
   - vorsorgedepot/package.json
+  - PRODUCT.md
+  - DESIGN.md
+  - .impeccable
+  - .superpowers
 
 
 plugins:
