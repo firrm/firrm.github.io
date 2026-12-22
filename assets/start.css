@@ -17,8 +17,10 @@
 body, h1, h2, p, ul { margin: 0; }
 body { display: flex; flex-direction: column; min-height: 100svh; }
 
-header { padding: 1.5rem var(--rand) 2.25rem; }
-.marke { font-weight: 700; }
+header { padding: 1.25rem var(--rand) 2.25rem; }
+.kopfzeile { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 1.5rem; }
+.kopfzeile a { padding-block: .6rem; }
+.logo { width: clamp(9rem, 13vw, 10.5rem); height: auto; }
 h1 {
   max-width: 16ch;
   margin-top: 1.75rem;
@@ -82,5 +84,5 @@ footer {
 }
 footer p, footer a { padding-block: .6rem; }
 footer nav { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
-footer a { color: inherit; text-underline-offset: .2em; }
-footer a:focus-visible { outline: 3px solid var(--tinte); }
+.kopfzeile a, footer a { color: inherit; text-underline-offset: .2em; }
+.kopfzeile a:focus-visible, footer a:focus-visible { outline: 3px solid var(--tinte); }

@@ -10,6 +10,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - PRODUCT.md
   - docs/
   - generated-images/
   - .impeccable
