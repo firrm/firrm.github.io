@@ -1,0 +1,16 @@
+
+  <ul class="projekte" role="list">
+    {%- for p in site.data.projekte %}
+    <li style="--grund:{{ p.grund }};--schrift:{{ p.schrift }}">
+      <div class="inhalt">
+        {%- if p.motiv %}
+        {% include motive/{{ p.motiv }} %}
+        {%- endif %}
+        <h2>{{ p.name }}</h2>
+        <p>{{ p.text }}</p>
+        <p class="zugang" id="zugang-{{ forloop.index }}">{{ p.zugang }}</p>
+        <a href="{{ p.url }}" aria-describedby="zugang-{{ forloop.index }}">{{ p.aktion }}</a>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>

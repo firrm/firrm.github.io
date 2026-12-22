@@ -2,7 +2,7 @@
 # motiv: optional, Datei in _includes/motive/
 - name: Vorsorgedepot
   url: /depot/
-  text: Was bringt dir das Altersvorsorgedepot ab 2027? Berechne Zulage und Auszahlung in Pizzen und vergleiche die Kosten der Anbieter.
+  text: Was bringt dir das Altersvorsorgedepot ab 2027? Berechne Zulage und Auszahlung, auch in Pizzen, und vergleiche die Kosten der Anbieter.
   aktion: Vorsorgedepot öffnen
   zugang: Frei zugänglich, ohne Anmeldung
   grund: "#ffb817"
@@ -13,7 +13,7 @@
   url: https://selffin.wiwi.tu-dortmund.de/
   text: Lerne Investition und Finanzierung in kurzen Lektionen und teste dein Wissen. Für Studierende der TU Dortmund.
   aktion: SelfFin öffnen
-  zugang: Anmeldung mit TU-Account
+  zugang: Weiter zur TU-Anmeldung, nur mit TU-Account
   grund: "#0d1047"
   schrift: "#ffffff"
   motiv: lernpfad.svg
