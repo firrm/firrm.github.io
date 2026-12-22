@@ -1,0 +1,7 @@
+<svg class="motiv" viewBox="-54 -54 108 108" aria-hidden="true">
+  <circle r="51" fill="#ffbe40" stroke="#14214a" stroke-width="2.5"/>
+  <circle r="43" fill="#ffde88" stroke="#de7517" stroke-width="3"/>
+  <g fill="#a24d0a"><circle r="8" cx="-24" cy="-13"/><circle r="9" cx="4" cy="-24"/><circle r="8" cx="23" cy="-3"/><circle r="8" cx="-13" cy="18"/><circle r="7" cx="15" cy="22"/></g>
+  <path d="M-50 0H50M0 -50V50" stroke="#14214a" stroke-width="1.5"/>
+  <path fill="#14214a" d="M-23 -29Q-9 -34 -13 -14Q-23 -16 -23 -29M4 10Q-4 -1 9 -10Q15 -4 4 10"/>
+</svg>
