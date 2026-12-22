@@ -1,8 +1,8 @@
 ---
 version: 1
-slug: "vorsorgedepot-index-html"
-primary_target: "vorsorgedepot/index.html"
-related_targets: ["vorsorgedepot/css/style.css","vorsorgedepot/js/app.js","vorsorgedepot/js/grafik.js"]
+slug: "depot-index-html"
+primary_target: "depot/index.html"
+related_targets: ["depot/css/style.css","depot/js/app.js","depot/js/grafik.js"]
 ---
 
 # Vorsorgedepot
