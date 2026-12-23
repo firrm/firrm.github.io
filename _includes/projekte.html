@@ -1,15 +1,15 @@
 
   <ul class="projekte" role="list">
     {%- for p in site.data.projekte %}
-    <li style="--grund:{{ p.grund }};--schrift:{{ p.schrift }}">
+    <li class="{{ p.flaeche }}">
       <div class="inhalt">
         {%- if p.motiv %}
-        {% include motive/{{ p.motiv }} %}
+        <img class="motiv" src="/assets/motive/{{ p.motiv }}-{{ p.flaeche | capitalize }}.svg" width="600" height="460" alt="">
         {%- endif %}
         <h2>{{ p.name }}</h2>
         <p>{{ p.text }}</p>
         <p class="zugang" id="zugang-{{ forloop.index }}">{{ p.zugang }}</p>
-        <a href="{{ p.url }}" aria-describedby="zugang-{{ forloop.index }}">{{ p.aktion }}</a>
+        <a href="{{ p.url }}" aria-describedby="zugang-{{ forloop.index }}">{{ p.aktion }} <span aria-hidden="true">→</span></a>
       </div>
     </li>
     {%- endfor %}

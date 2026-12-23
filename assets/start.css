@@ -1,48 +1,74 @@
-@font-face {
-  font-family: Archivo;
-  font-weight: 100 900;
-  font-stretch: 75% 125%;
-  font-display: swap;
-  src: url("/assets/fonts/archivo-latin.woff2") format("woff2");
-}
+/* FiRRM Design Guide 1.0 */
+@font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url("/assets/fonts/Inter-Regular.woff2") format("woff2"); }
+@font-face { font-family: Inter; font-weight: 700; font-display: swap; src: url("/assets/fonts/Inter-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Inter Display"; font-weight: 700; font-display: swap; src: url("/assets/fonts/InterDisplay-Bold.woff2") format("woff2"); }
 
 :root {
-  --tinte: #14214a;
-  --rand: clamp(1.25rem, 4vw, 3.5rem);
-  color: var(--tinte);
-  background: #fff;
-  font: 112.5%/1.5 Archivo, Arial, sans-serif;
+  --rand: clamp(1.15rem, 5vw, 4.5rem);
+  color: var(--text);
+  background: var(--grund);
+  font: 112.5%/1.5 Inter, Arial, sans-serif;
+}
+:root, .hell {
+  --grund: #fff;
+  --text: #073c46;
+  --blau: #106f87;
+  --linie: #c7ddda;
+  --knopf: #073c46;
+  --knopftext: #fff;
+}
+.dunkel {
+  --grund: #073c46;
+  --text: #fff;
+  --blau: #73d1e6;
+  --linie: #32636d;
+  --knopf: #ffcb45;
+  --knopftext: #073c46;
 }
 * { box-sizing: border-box; }
 body, h1, h2, p, ul { margin: 0; }
 body { display: flex; flex-direction: column; min-height: 100svh; }
 
-header { padding: 1.25rem var(--rand) 2.25rem; }
+header { padding: 1.35rem var(--rand) 2rem; }
 .kopfzeile { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 1.5rem; }
-.kopfzeile a { padding-block: .6rem; }
-.logo { width: clamp(9rem, 13vw, 10.5rem); max-width: 100%; height: auto; }
-h1 {
-  margin-top: 1.25rem;
-  font-size: min(8.3vw, clamp(2.4rem, 5.2vw, 4.25rem));
-  font-stretch: 118%;
-  font-weight: 800;
-  line-height: 1.04;
+.logo { width: clamp(8rem, 13vw, 9.35rem); max-width: 100%; height: auto; }
+.kopfzeile a, footer a {
+  padding-block: .6rem;
+  color: var(--blau);
+  font-weight: 700;
+  text-underline-offset: .22em;
+}
+.kopfzeile a:hover, footer a:hover { text-decoration-thickness: .16em; }
+.kopfzeile a:focus-visible, footer a:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+
+h1, h2 {
+  font-family: "Inter Display", Inter, Arial, sans-serif;
+  font-weight: 700;
   letter-spacing: -.03em;
-  max-width: 16ch;
+  overflow-wrap: anywhere;
   text-wrap: balance;
 }
+h1 { margin-top: 1.5rem; font-size: clamp(1.87rem, 4.4vw, 3.73rem); line-height: 1.07; }
 .absender { margin-top: .75rem; text-wrap: balance; }
 
 /* Letzte Reihe füllt die Breite */
 main { display: grid; flex: 1; }
-.projekte { display: flex; flex-wrap: wrap; padding: 0; list-style: none; }
+.projekte {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px;
+  padding: 0;
+  border-block: 1px solid var(--linie);
+  background: var(--linie);
+  list-style: none;
+}
 .projekte li {
   position: relative;
   display: grid;
   flex: 1 1 max(20rem, 30%);
   min-width: 0;
   padding: 2rem var(--rand) 2.25rem;
-  color: var(--schrift);
+  color: var(--text);
   background: var(--grund);
   container-type: inline-size;
 }
@@ -50,35 +76,27 @@ main { display: grid; flex: 1; }
 .projekte li:first-child:nth-last-child(4),
 .projekte li:first-child:nth-last-child(4) ~ li { flex-basis: max(20rem, 40%); }
 
-.inhalt { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
-.motiv { width: clamp(8rem, 12vw, 15rem); margin-bottom: 1.25rem; }
-h2 {
-  max-width: 100%;
-  font-size: clamp(1.4rem, 9cqi, 2.75rem);
-  font-stretch: 110%;
-  font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -.025em;
-  overflow-wrap: anywhere;
-  hyphens: auto;
-}
-.inhalt p { max-width: min(42ch, 100%); margin-top: .75rem; text-wrap: pretty; }
-.inhalt .zugang { margin-bottom: 1.25rem; font-weight: 650; }
+.inhalt { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; overflow-wrap: anywhere; }
+.motiv { width: clamp(11rem, 20vw, 17rem); height: auto; margin-bottom: 1rem; }
+h2 { max-width: 100%; font-size: clamp(1.5rem, 9cqi, 2.65rem); line-height: 1.1; hyphens: auto; }
+.inhalt p { max-width: min(43ch, 100%); margin-top: .65rem; text-wrap: pretty; }
+.inhalt .zugang { margin-bottom: 1.1rem; font-weight: 700; }
 .inhalt a {
   max-width: 100%;
   margin-top: auto;
-  padding: .7rem 1.15rem;
+  padding: .65rem 1rem;
   border: 2px solid transparent;
-  color: var(--grund);
-  background: var(--schrift);
+  color: var(--knopftext);
+  background: var(--knopf);
   font-weight: 700;
   text-decoration: none;
 }
+.inhalt a span { margin-left: .5em; }
 /* Ganze Fläche klickbar */
 .inhalt a::after { position: absolute; inset: 0; content: ""; }
-.projekte li:hover a { text-decoration: underline; text-underline-offset: .2em; }
+.projekte li:hover a { text-decoration: underline; text-underline-offset: .22em; }
 .inhalt a:focus-visible { outline: none; }
-.inhalt a:focus-visible::after { outline: 4px solid var(--schrift); outline-offset: -12px; }
+.inhalt a:focus-visible::after { outline: 4px solid var(--text); outline-offset: -12px; }
 
 /* Breite Fläche: Motiv rechts */
 @container (min-width: 40rem) {
@@ -87,33 +105,36 @@ h2 {
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-rows: auto auto auto 1fr;
     align-items: start;
-    column-gap: 3rem;
+    align-self: center;
+    column-gap: 2.5rem;
     justify-items: start;
+    font-size: 1.1rem;
   }
   .inhalt > * { grid-column: 1; }
-  .inhalt > .motiv { grid-area: 1 / 2 / -1 / 3; width: min(38cqi, 24rem); margin: 0; }
-  .inhalt { align-self: center; font-size: 1.1rem; }
-  h2 { font-size: min(5.6cqi, 3.1rem); }
+  .inhalt > .motiv { grid-area: 1 / 2 / -1 / 3; width: min(44cqi, 28rem); margin: 0; }
+  h2 { font-size: min(5.6cqi, 3rem); }
   .inhalt a { margin-top: .5rem; }
 }
 
 /* Mobil: Motiv neben dem Titel */
-@media (width < 720px) {
+@media (width <= 50rem) {
   header { padding-block: .9rem 1.1rem; }
-  h1 { margin-top: .8rem; }
+  h1 { margin-top: .8rem; font-size: clamp(1.45rem, 8vw, 2.4rem); }
   .absender { margin-top: .4rem; }
-  .projekte li { padding-block: 1.1rem 1.25rem; }
+  .projekte li, .projekte li:first-child:nth-last-child(4) ~ li { flex-basis: 100%; }
+  .projekte li { padding-block: .7rem 1.1rem; }
   .inhalt {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
-    column-gap: .85rem;
+    grid-template-rows: none;
     align-items: center;
+    column-gap: .75rem;
     justify-items: start;
   }
   .inhalt > * { grid-column: 1 / -1; }
-  .inhalt > .motiv { grid-area: 1 / 1; width: min(16vw, 5rem); margin: 0; }
+  .inhalt > .motiv { grid-area: 1 / 1; width: min(23vw, 7rem); margin: 0; }
   .motiv + h2 { grid-area: 1 / 2; }
-  .inhalt p { margin-top: .5rem; }
+  .inhalt p { margin-top: .45rem; }
   .inhalt .zugang { margin-bottom: .85rem; }
 }
 
@@ -128,5 +149,3 @@ footer {
 footer p, footer a { padding-block: .6rem; }
 footer p { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 footer nav { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
-.kopfzeile a, footer a { color: inherit; text-underline-offset: .2em; }
-.kopfzeile a:focus-visible, footer a:focus-visible { outline: 3px solid var(--tinte); }
