@@ -1,19 +1,18 @@
 # Reihenfolge hier = Reihenfolge auf der Startseite
-# motiv: optional, Datei in _includes/motive/
+# flaeche: hell oder dunkel
+# motiv: optional, Datei in assets/motive/ ohne Endung -Hell.svg oder -Dunkel.svg
 - name: Vorsorgedepot
   url: /depot/
   text: Was bringt dir das Altersvorsorgedepot ab 2027? Berechne Zulage und Auszahlung, auch in Pizzen, und vergleiche die Kosten der Anbieter.
   aktion: Vorsorgedepot öffnen
   zugang: Frei zugänglich, ohne Anmeldung
-  grund: "#ffb817"
-  schrift: "#14214a"
-  motiv: pizza.svg
+  flaeche: hell
+  motiv: 01-Zinseszins
 
 - name: SelfFin
   url: https://selffin.wiwi.tu-dortmund.de/
   text: Lerne Investition und Finanzierung in kurzen Lektionen und teste dein Wissen. Für Studierende der TU Dortmund.
   aktion: SelfFin öffnen
   zugang: Weiter zur TU-Anmeldung, nur mit TU-Account
-  grund: "#0d1047"
-  schrift: "#ffffff"
-  motiv: lernpfad.svg
+  flaeche: dunkel
+  motiv: 02-Diversifikation

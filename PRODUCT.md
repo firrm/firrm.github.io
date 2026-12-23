@@ -42,14 +42,15 @@ Die Übersicht verteilt nur. Die Projekte laufen eigenständig:
 ## Brand Commitments
 
 - Name: FiRRM. Titel der Seite: „FiRRM-Projekte“.
-- FiRRM-Logo im Kopf: `assets/firrm-logo.png`, unverändert.
+- Verbindlich ist der FiRRM Design Guide 1.0 vom 23. Dezember 2026: Wort-Bild-Marke 07M, Palette, Inter und Illustrationen.
+- Im Kopf steht `assets/FiRRM-A2-07M-Hell.svg`. Logo und Illustrationen bleiben unverändert.
 - Eigener Auftritt ohne TU-Corporate-Design. Das TU-Logo wird nicht verwendet, die TU Dortmund erscheint nur als Text.
 - Der Link zur Lehrstuhlseite https://finance.wiwi.tu-dortmund.de/ steht sichtbar im Kopf.
 
 ## Evidence on Hand
 
 - Projekttexte und Zugangsangaben: `_data/projekte.yml`
-- Motive: `_includes/motive/pizza.svg`, `_includes/motive/lernpfad.svg`
+- Illustrationen aus dem Design Guide: `assets/motive/`
 - Nutzerzahlen, Testimonials und Pressestimmen liegen nicht vor und werden nicht erfunden.
 
 ## Product Principles
