@@ -4,11 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
+{%- if page.beschreibung %}
+<meta name="description" content="{{ page.beschreibung }}">
+{%- else %}
 <meta name="description" content="Alle Projekte von FiRRM an der TU Dortmund: {{ site.data.projekte | map: 'name' | join: ', ' }}.">
+{%- endif %}
 {%- if page.url == "/404.html" %}
 <meta name="robots" content="noindex">
 {%- else %}
-<link rel="canonical" href="{{ site.url }}/">
+<link rel="canonical" href="{{ site.url }}{{ page.url | remove: 'index.html' }}">
 {%- endif %}
 <meta property="og:title" content="FiRRM-Projekte">
 <meta property="og:description" content="Finanzwirtschaft zum Ausprobieren, von FiRRM an der TU Dortmund.">
@@ -27,20 +31,30 @@
 <body>
 <header>
   <div class="kopfzeile">
+    {%- if page.textseite %}
+    <a class="heim" href="/"><img class="logo" src="/assets/FiRRM-A2-07M-Hell.svg" width="341" height="100" alt="FiRRM, zur Projektübersicht"></a>
+    {%- else %}
     <img class="logo" src="/assets/FiRRM-A2-07M-Hell.svg" width="341" height="100" alt="FiRRM">
+    {%- endif %}
     <a href="https://finance.wiwi.tu-dortmund.de/">Zum Lehrstuhl</a>
   </div>
   <h1>{{ page.ueberschrift }}</h1>
   <p class="absender">{{ page.zeile }}</p>
 </header>
 <main>
+  {%- if page.textseite %}
+  <div class="fliesstext">
+{{ content }}
+  </div>
+  {%- else %}
   {%- include projekte.html %}
+  {%- endif %}
 </main>
 <footer>
   <p>Lehrstuhl FiRRM, Fakultät Wirtschaftswissenschaften, TU Dortmund</p>
   <nav aria-label="Rechtliches">
     <a href="https://finance.wiwi.tu-dortmund.de/impressum/">Impressum</a>
-    <a href="https://www.tu-dortmund.de/datenschutz/">Datenschutz</a>
+    <a href="/datenschutz/">Datenschutz</a>
   </nav>
 </footer>
 </body>

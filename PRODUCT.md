@@ -35,8 +35,8 @@ Die Übersicht verteilt nur. Die Projekte laufen eigenständig:
 - Aufgenommen wird nur, was man interaktiv ausprobieren kann. Keine Kurse, Videos, Materialsammlungen oder Forschungsdaten. Erwarteter Umfang: etwa 2 bis 6 Projekte.
 - Jekyll auf GitHub Pages, gebaut aus `main`. Projekte stehen in `_data/projekte.yml`; die Reihenfolge dort ist die Reihenfolge auf der Seite. Motive sind optional.
 - `/vorsorgedepot/` leitet auf `/depot/` weiter und übernimmt Suchparameter und Anker.
-- Keine Dritt-Dienste: kein Tracking, keine Cookies, keine CDNs, Schriften lokal.
-- Links zu Lehrstuhl, Impressum und Datenschutz führen auf TU-Seiten.
+- Keine Dritt-Dienste, keine Cookies, keine CDNs, Schriften lokal. Statistik nur über das eigene Matomo im Netz der TU Dortmund, mit „Do Not Track“.
+- Links zu Lehrstuhl und Impressum führen auf TU-Seiten. Der Datenschutzhinweis liegt unter `/datenschutz/` und verweist für den Rest auf die TU.
 - Offen: Die Seite ist derzeit deutsch und in Du-Form. Ob das verbindlich ist, ist nicht entschieden.
 
 ## Brand Commitments
