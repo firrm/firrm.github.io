@@ -1,0 +1,41 @@
+---
+layout: null
+sitemap: false
+---
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-t1Wi8GA/uZQVq7vvMhoXuPZANShA4BWMWL0jpQiitoU='; style-src 'self' 'unsafe-inline'; frame-src 'self' about:; connect-src 'self'; font-src 'self' data:; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>SelfFin · Designvorschau</title>
+  <link rel="icon" href="/assets/FiRRM-A2-07M-Symbol-Hell.svg">
+  <link rel="stylesheet" href="/assets/start.css">
+  <link rel="stylesheet" href="galerie.css">
+  <script defer src="galerie.js"></script>
+</head>
+<body>
+  <header class="kopfzeile">
+    <img class="logo" src="/assets/FiRRM-A2-07M-Hell.svg" width="341" height="100" alt="FiRRM">
+    <button id="lock" hidden>Sperren</button>
+  </header>
+  <main id="intro">
+    <div>
+      <p class="label">SelfFin</p>
+      <h1>Designvorschau</h1>
+      <p>Vergleiche die helle und dunkle Ansicht der App.</p>
+      <form>
+        <label for="password">Team-Passwort</label>
+        <input id="password" type="password" autocomplete="off" required aria-describedby="status">
+        <button type="submit" disabled>Vorschau öffnen</button>
+        <p id="status" role="status"></p>
+        <noscript>Bitte aktiviere JavaScript zum Entschlüsseln.</noscript>
+      </form>
+    </div>
+    <img class="motiv" src="/assets/motive/01-Zinseszins-Hell.svg" alt="">
+  </main>
+  <iframe sandbox="allow-scripts" title="SelfFin in Hell und Dunkel" hidden></iframe>
+</body>
+</html>
